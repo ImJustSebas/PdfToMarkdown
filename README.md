@@ -1,4 +1,4 @@
-# pdf2md
+# PdfToMarkdown
 
 Aplicación de escritorio para convertir archivos PDF a Markdown, con interfaz Fluent Design. Usa [PySide6](https://doc.qt.io/qtforpython-6/), [PySide6-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) y [MarkItDown](https://github.com/microsoft/markitdown).
 
@@ -45,7 +45,7 @@ Los PDFs escaneados (solo imágenes) no tienen texto extraíble y muestran un er
 ```
 main.py             Punto de entrada
 requirements.txt    Dependencias
-pdf2md/
+PdfToMarkdown/
   app.py            Ventana principal
   widgets.py        Fila de archivo
   converter.py      Lógica de conversión (sin interfaz)

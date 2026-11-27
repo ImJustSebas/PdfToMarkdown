@@ -43,7 +43,7 @@ def unique_output_path(dest_dir: Path, stem: str) -> Path:
 
 
 def check_writable(dest_dir: Path) -> str | None:
-    test = dest_dir / ".pdf2md_write_test"
+    test = dest_dir / ".PdfToMarkdown_write_test"
     try:
         test.write_text("ok", encoding="utf-8")
         test.unlink()

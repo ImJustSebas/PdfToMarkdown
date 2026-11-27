@@ -68,7 +68,7 @@ class MainPage(QWidget):
         root.setContentsMargins(36, 24, 36, 28)
         root.setSpacing(16)
 
-        root.addWidget(TitleLabel("pdf2md"))
+        root.addWidget(TitleLabel("PdfToMarkdown"))
         sub = BodyLabel("Convierte PDFs a Markdown sin borrar los originales")
         sub.setTextColor("#7a7a7a", "#a0a0a0")
         root.addWidget(sub)
@@ -362,12 +362,12 @@ class App(FluentWindow):
         super().__init__()
         setTheme(Theme.AUTO)
         setThemeColor("#0078d4")
-        self.setWindowTitle("pdf2md")
+        self.setWindowTitle("PdfToMarkdown")
         self.resize(760, 760)
         self.setMinimumSize(640, 640)
 
         self.page = MainPage(self)
-        self.addSubInterface(self.page, FIF.DOCUMENT, "pdf2md")
+        self.addSubInterface(self.page, FIF.DOCUMENT, "PdfToMarkdown")
         self.navigationInterface.hide()
 
         screen = QApplication.primaryScreen().availableGeometry()
